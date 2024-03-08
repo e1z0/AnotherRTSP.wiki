@@ -17,6 +17,7 @@
 * More led colors or some other nice behavior presentations
 * More advanced notifications
 * Make camera name captions completely transparent
+* Display resources utilization per camera window
 
 ## v0.4 Not yet planned for the release
 
