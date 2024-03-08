@@ -16,3 +16,4 @@
 * Recording start/stop on each camera
 * More led colors or some other nice behavior presentations
 * More advanced notifications
+* Make camera name captions completely transparent
