@@ -54,6 +54,8 @@ The alert should be sent for the profile you would like it to trigger
 
 Right click on any of active cameras on the AnotherRTSP program, select menu settings > MQTT > edit alerts, press new and put the data on
 
-![Screenshot_13](https://github.com/e1z0/AnotherRTSP/assets/7213361/6f319b99-bf22-4a38-8cf4-4a229ce10cfa)
 
-You can set any behavior you want. As of writing, only 'LED' and 'Log message' behaviors are working. Others are in the works..
+![Screenshot_17](https://github.com/e1z0/AnotherRTSP/assets/7213361/287728e1-11fa-4136-80a3-658eda4ba0af)
+
+
+You can set any behavior you want. As of writing, only 'LED', 'Log message' and Toast behaviors are working. Others are in the works..
