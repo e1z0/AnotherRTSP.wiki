@@ -23,26 +23,28 @@ Motion zones must be checked. At least 1 zone must be checked (A-H) with Any sel
 Action section: Click on On alert, in the popup window, create new (or modify) alert for MQTT with the following settings:
 
 * Topic - `BlueIris/CameraName/Status`
-* Payload - `{ "type": "&TYPE", "trigger": "ON" }`
-* for On reset do the same with payload: `{ "type": "&TYPE", "trigger": "OFF" }`
+* Payload - `1`
+* for On reset do the same with payload: `0`
 
 The alert should be sent for the profile you would like it to trigger.
 
 ![bi-motion-alerts](https://github.com/e1z0/AnotherRTSP/assets/7213361/b8f9df4c-e987-466d-b909-0fdc55cd0f89)
 
-![bi-alerts-list](https://github.com/e1z0/AnotherRTSP/assets/7213361/9fc250e7-c1bc-4aac-87dc-ad024febc51c)
+![Screenshot_14](https://github.com/e1z0/AnotherRTSP/assets/7213361/b49b3f37-b036-4fb9-a0d5-d7c3d5807afe)
 
-![Screenshot_8](https://github.com/e1z0/AnotherRTSP/assets/7213361/9b9bf9ae-8cb7-4852-93b4-919937a96ba1)
+![Screenshot_15](https://github.com/e1z0/AnotherRTSP/assets/7213361/aca287ce-de82-4654-addd-863e3fb53284)
 
 ## Watchdog (Connectivity)
+
+
 
 Camera settings -> Watchdog
 in the action's section click on On loss of signal,
 then in the popup window, create new (or modify) alert for MQTT with the following settings:
 
 * Topic - `BlueIris/CameraName/Conn`
-* Payload - `{ "type": "Connectivity", "trigger": "OFF" }`
-* for On signal restoration do the same with payload: `{ "type": "Connectivity", "trigger": "ON" }`
+* Payload - `0`
+* for On signal restoration do the same with payload: `1`
 
 The alert should be sent for the profile you would like it to trigger
 
@@ -52,6 +54,6 @@ The alert should be sent for the profile you would like it to trigger
 
 Right click on any of active cameras on the AnotherRTSP program, select menu settings > MQTT > edit alerts, press new and put the data on
 
-![Screenshot_10](https://github.com/e1z0/AnotherRTSP/assets/7213361/0be3b4e1-505a-4470-a90b-eee7f7a1855d)
+![Screenshot_13](https://github.com/e1z0/AnotherRTSP/assets/7213361/6f319b99-bf22-4a38-8cf4-4a229ce10cfa)
 
 You can set any behavior you want. As of writing, only 'LED' and 'Log message' behaviors are working. Others are in the works..
