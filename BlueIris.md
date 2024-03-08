@@ -1,5 +1,8 @@
-# BlueIris Setup
+# Blue Iris MQTT Based notification on object detection
 
+This article will guide you through MQTT integration and event setup. It will help you set up Blue Iris to use an MQTT server for event notifications on object detection and then set up AnotherRTSP for alert notifications and other behaviors.
+
+# BlueIris 
 Assuming you are already using the MQTT server on the network. If not read the page about the [[mqtt server]].
 
 In the Blue Iris Options panel, on the Digital IO and IoT tab under MQTT, select "Configure..." and enter the host and port of the MQTT server, and username/password if needed.
