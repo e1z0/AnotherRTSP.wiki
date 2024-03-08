@@ -7,7 +7,7 @@
 * <del>Add what necessary for mqtt to support integrations with Frigate and BlueIrirs</dev> **In progress**
 * <del>Leds have basic captions</del>
 * <del>Finish notifications to work (will be very primitive)</del>
-* Finish general settings tab
+* <del>Finish general settings tab</del>
 * Tray icon
 
 ## v0.3 Planned to be released sometime in 2024.04
