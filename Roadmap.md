@@ -1,6 +1,6 @@
 # Roadmap
 
-## v0.2 
+## v0.2 Planned to be released sometime in 2024.03
 
 * <del>Add option, that on one camera focus, all cameras will be focused and become on top</del> --> Added in Advanced settings
 * <del>On hover on the video, show the camera name as tooltip</del> --> Implemented using disappearing label on the left window corner with ability to show it always or make it disappear automatically
@@ -10,10 +10,15 @@
 * Finish general settings tab
 * Tray icon
 
-## v0.3
+## v0.3 Planned to be released sometime in 2024.04
 
 * Disable selected cameras in context menu
 * Recording start/stop on each camera
 * More led colors or some other nice behavior presentations
 * More advanced notifications
 * Make camera name captions completely transparent
+
+## v0.4 Not yet planned for the release
+
+* Finish window that will start first if the application have no settings specified (such as no cams..) it will guide people trough the setup process of the application
+
