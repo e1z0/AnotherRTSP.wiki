@@ -10,7 +10,7 @@
 * <del>Finish general settings tab</del>
 * Tray icon
 
-## v0.3 Planned to be released sometime in 2024.04
+## v0.3 Planned to be released sometime in 2024
 
 * Disable selected cameras in context menu
 * Recording start/stop on each camera
