@@ -8,6 +8,12 @@
 * <del>Leds have basic captions</del>
 * <del>Finish notifications to work (will be very primitive)</del>
 * <del>Finish general settings tab</del>
+* <del>Backup settings of the application in settings form</del>
+* <del>Seset windows positions button in settings</del>
+* <del>Enable/disable custom UI selection in settings</del>
+* <del>Enable/disable logging support in settings</del>
+* <del>Add/remove cameras using settings window</del>
+* <del>Other Advanced settings such as "All Cameras windows are always on top", "Static Camera caption", "Disable camera caption completely"</del>
 * Tray icon
 
 ## v0.3 Planned to be released sometime in 2024
