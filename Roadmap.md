@@ -14,6 +14,7 @@
 * <del>Enable/disable logging support in settings</del>
 * <del>Add/remove cameras using settings window</del>
 * <del>Other Advanced settings such as "All Cameras windows are always on top", "Static Camera caption", "Disable camera caption completely"</del>
+* <del>Improve setup, detect missing VC++ and .NET components on pre Win7 operating systems</del>
 * Tray icon
 
 ## v0.3 Planned to be released sometime in 2024
