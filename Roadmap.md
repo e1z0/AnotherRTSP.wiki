@@ -15,7 +15,7 @@
 * Disable selected cameras in context menu
 * Recording start/stop on each camera
 * More led colors or some other nice behavior presentations
-* More advanced notifications
+* More advanced notifications, add baloon notifications
 * Make camera name captions completely transparent
 * Display resources utilization per camera window
 
