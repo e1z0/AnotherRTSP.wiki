@@ -14,3 +14,5 @@
 * <del>Other Advanced settings such as "All Cameras windows are always on top", "Static Camera caption", "Disable camera caption completely"</del>
 * <del>Improve setup, detect missing VC++ and .NET components on pre Win7 operating systems</del>
 * <del>Tray icon</del>
+
+# v0.1 (Initial release 2023.03.07)
