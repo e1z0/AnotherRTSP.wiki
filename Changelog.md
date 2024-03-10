@@ -1,6 +1,4 @@
-# Changelog
-
-## v0.2 (Released in 2024.02.10)
+# v0.2 (Released in 2024.02.10)
 
 * <del>Add option, that on one camera focus, all cameras will be focused and become on top</del> --> Added in Advanced settings
 * <del>On hover on the video, show the camera name as tooltip</del> --> Implemented using disappearing label on the left window corner with ability to show it always or make it disappear automatically
