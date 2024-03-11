@@ -2,6 +2,7 @@
 
 * Rewrite camera handling as a single class object 
 * Disable selected cameras in context menu
+* Make more dynamic cameras context menu 
 * Recording start/stop on each camera
 * Sound play/stop on each camera
 * More led colors or some other nice behavior presentations
