@@ -1,7 +1,9 @@
 # v0.3 Planned to be released sometime in 2024
 
+* Rewrite camera handling as a single class object 
 * Disable selected cameras in context menu
 * Recording start/stop on each camera
+* Sound play/stop on each camera
 * More led colors or some other nice behavior presentations
 * More advanced notifications, add baloon notifications
 * Make camera name captions completely transparent
