@@ -12,4 +12,5 @@
 # v0.4 Not yet planned for the release
 
 * Finish window that will start first if the application have no settings specified (such as no cams..) it will guide people trough the setup process of the application
+* Properly handle all remaining exceptions and add the missing ones
 
