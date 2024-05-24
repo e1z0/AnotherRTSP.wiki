@@ -1,15 +1,10 @@
-# v0.3 Planned to be released sometime in 2024
+# v0.4 Planned to be released sometime in 2024
 
-* <del>Rewrite camera handling as a single class object</del>
-* <del>Disable selected cameras in context menu</del>
-* <del>Make more dynamic cameras context menu</del>
-* <del>Recording start/stop on each camera</del>
-* <del>Sound play/stop on each camera</del>
 * More led colors or some other nice behavior presentations
 * More advanced notifications, add baloon notifications
 
 
-# v0.4 Not yet planned for the release
+# v0.5 Not yet planned for the release
 
 * Finish window that will start first if the application have no settings specified (such as no cams..) it will guide people trough the setup process of the application
 * Properly handle all remaining exceptions and add the missing ones
