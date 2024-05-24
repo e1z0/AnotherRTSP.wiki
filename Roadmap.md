@@ -2,6 +2,7 @@
 
 * More led colors or some other nice behavior presentations
 * More advanced notifications, add baloon notifications
+* Do not overwrite existing installation settings (preserve .ini file)
 
 
 # v0.5 Not yet planned for the release
