@@ -1,3 +1,11 @@
+# v0.3 (Released in 2024.05.24)
+
+* Rewritten camera handling as a single class object
+* Ability to disable selected cameras in context menu
+* More dynamic cameras context menu
+* Recording start/stop on each camera
+* Sound play/stop on each camera
+
 # v0.2 (Released in 2024.02.10)
 
 * Add option, that on one camera focus, all cameras will be focused and become on top
