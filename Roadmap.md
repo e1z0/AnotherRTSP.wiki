@@ -13,6 +13,7 @@
 
 # Ideas for later releases
 
+* Implement self update system
 * Display resources utilization per camera window
 * Make camera name captions completely transparent
 * Write support for ONVIF and PTZ camera movement
