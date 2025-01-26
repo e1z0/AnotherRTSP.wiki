@@ -1,4 +1,4 @@
-# v0.4 Planned to be released sometime in 2024
+# v0.4 Planned to be released sometime in 2025
 
 * More led colors or some other nice behavior presentations
 * More advanced notifications, add baloon notifications
