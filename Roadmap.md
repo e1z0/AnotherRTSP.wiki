@@ -1,8 +1,28 @@
 # v0.4 Planned to be released sometime in 2025
 
-* More led colors or some other nice behavior presentations
-* More advanced notifications, add baloon notifications
-* Do not overwrite existing installation settings (preserve .ini file)
+## 🚀 New Features (will be added)
+
+- 🛠️ Rewritten code base 60%
+- 🛠️ Migration from INI-based configuration to YAML-based system.
+- 📡 MQTT Dynamic Scripting: Lua scripts will be able to subscribe to MQTT topics, react to events, and run in parallel background threads.
+- 🖥️ Lua Integration: `Log`, `BalloonTip`, `Notify`, and `PlaySound` functions will be exposed to Lua scripts.
+- 🎵 Sound Manager: The app will support playing any sound format (WAV, MP3, OGG) automatically detected from the `sounds/` folder.
+- 🔔 Tray Balloon Notifications: Lua scripts and system alerts will trigger tray notifications with custom title, text, icon, and timeout.
+- 🚀 Synthwave Matrix About Window: A new futuristic About window will feature a neon gradient background, animated falling emoji rain, ambient synthwave sound, smooth fade-in/out animations, and clickable links.
+- 🎨 Lua Script Editor: A simple built-in Lua editor will be added.
+
+## 🛠️ Improvements (will be improved)
+
+- 🔄 MQTT Reconnect Recovery: The app will automatically re-subscribe to static YML topics and dynamic Lua topics after disconnection (e.g., after computer sleep).
+- 🛡️ Safe MQTT Subscriptions: Duplicate topic subscriptions will be prevented using an internal tracking system.
+- ⚡ Faster Lua Engine Binding: Only selected functions will be registered into Lua, improving script safety and clarity.
+- 🖌️ Improved Application Shutdown: Lua threads and MQTT services will shut down cleanly when the application exits.
+
+## 🐞 Fixes (will be fixed)
+
+- 🛠️ Lua Error Handling: Lua script runtime errors will be properly logged into the application logs.
+- 🛠️ MQTT Client Stability: MQTT connection and disconnection events will be handled more robustly.
+- 🛠️ Sound Playback Handling: Playing missing or unsupported sound files will no longer cause application crashes.
 
 
 # v0.5 Not yet planned for the release
