@@ -11,6 +11,13 @@
 - 🚀 Synthwave Matrix About Window: A new futuristic About window will feature a neon gradient background, animated falling emoji rain, ambient synthwave sound, smooth fade-in/out animations, and clickable links.
 - 🎨 Lua Script Editor: A simple built-in Lua editor will be added.
 
+## 🔔 New Notification System (will be added)
+
+- A custom Notify Window system will be introduced for in-app notifications.
+- Notifications will feature modern design: rounded corners, gradient backgrounds, smooth animations, and optional tray balloons.
+- Notifications can be triggered from Lua scripts, allowing camera motion alerts, MQTT events, or custom script messages.
+- Notifications can be customized with title, text, timeout, and click-to-dismiss functionality.
+
 ## 🛠️ Improvements (will be improved)
 
 - 🔄 MQTT Reconnect Recovery: The app will automatically re-subscribe to static YML topics and dynamic Lua topics after disconnection (e.g., after computer sleep).
