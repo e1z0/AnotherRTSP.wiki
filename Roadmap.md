@@ -10,6 +10,7 @@
 - 🔔 Tray Balloon Notifications: Lua scripts and system alerts will trigger tray notifications with custom title, text, icon, and timeout.
 - 🚀 Synthwave Matrix About Window: A new futuristic About window will feature a neon gradient background, animated falling emoji rain, ambient synthwave sound, smooth fade-in/out animations, and clickable links.
 - 🎨 Lua Script Editor: A simple built-in Lua editor will be added.
+- Allow users to resize individual camera views with the mouse for better layout flexibility.
 
 ## 🔔 New Notification System (will be added)
 
